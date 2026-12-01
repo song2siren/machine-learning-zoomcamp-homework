@@ -222,3 +222,6 @@ car_fuel_efficiency_2026.csv
 course_lead_scoring_2026.csv
 08-deep-learning/data.zip
 08-deep-learning/data/
+09-serverless/hair_classifier_v1.onnx
+09-serverless/hair_classifier_v1.onnx.data
+09-serverless/sample.jpeg
